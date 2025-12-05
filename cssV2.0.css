@@ -27,9 +27,7 @@ body {
   margin:28px auto;
 }
 
-/* ========================================
-   HEADER
-   ======================================== */
+/* HEADER */
 header {
   display:flex;
   align-items:center;
@@ -45,30 +43,15 @@ header {
 }
 
 #mainLogo {
-  width:78px;
-  height:78px;
+  width: 140px;
+  height:80px;
   object-fit:contain;
   transform:scale(.95);
   opacity:.95;
   transition:transform .9s cubic-bezier(.2,.9,.3,1),filter .6s;
 }
 
-.logo-anim {
-  animation:logoGlow 2.8s infinite;
-}
-
-@keyframes logoGlow {
-  0% {
-    filter:drop-shadow(0 0 0 rgba(212,175,55,0));
-  }
-  50% {
-    filter:drop-shadow(0 8px 22px rgba(212,175,55,0.12));
-  }
-  100% {
-    filter:drop-shadow(0 0 0 rgba(212,175,55,0));
-  }
-}
-
+/* Brand */
 .brand-title h1 {
   font-family:"Playfair Display",serif;
   font-size:20px;
@@ -100,9 +83,7 @@ nav a:hover {
   color:var(--gold);
 }
 
-/* ========================================
-   HERO SECTION
-   ======================================== */
+/* HERO */
 .hero {
   display:grid;
   grid-template-columns:1fr 380px;
@@ -168,9 +149,7 @@ nav a:hover {
   background:#e5c04a;
 }
 
-/* ========================================
-   SECTIONS
-   ======================================== */
+/* SECTIONS */
 .section {
   margin-top:50px;
 }
@@ -182,9 +161,7 @@ nav a:hover {
   color:var(--gold);
 }
 
-/* ========================================
-   MOVIE CARDS
-   ======================================== */
+/* MOVIE CARDS */
 .cards {
   display:grid;
   grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
@@ -207,7 +184,7 @@ nav a:hover {
 }
 
 .movie-card .poster {
-  height:350px;
+  height:300px;
   overflow:hidden;
   background:#111;
   position:relative;
@@ -244,90 +221,7 @@ nav a:hover {
   opacity:1;
 }
 
-.sala-badge {
-  position:absolute;
-  top:12px;
-  right:12px;
-  padding:6px 12px;
-  border-radius:10px;
-  font-weight:700;
-  color:#fff;
-  display:flex;
-  gap:8px;
-  align-items:center;
-  backdrop-filter:blur(10px);
-  box-shadow:0 4px 12px rgba(0,0,0,0.5);
-  z-index:10;
-  font-size:11px;
-}
-
-.movie-card .info {
-  padding:16px;
-}
-
-.movie-card h4 {
-  font-size:17px;
-  margin-bottom:8px;
-  font-weight:700;
-}
-
-.movie-card .meta {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  margin-bottom:8px;
-  font-size:13px;
-}
-
-.movie-card .meta small:last-child {
-  color:var(--gold);
-  font-weight:700;
-}
-
-.movie-card p {
-  color:var(--muted);
-  font-size:14px;
-  line-height:1.5;
-  margin-bottom:12px;
-}
-
-.movie-actions {
-  display:flex;
-  gap:8px;
-  margin-top:12px;
-}
-
-.movie-actions button {
-  flex:1;
-  padding:10px;
-  border-radius:8px;
-  border:none;
-  background:var(--gold);
-  color:#000;
-  font-weight:700;
-  cursor:pointer;
-  transition:all .3s;
-}
-
-.movie-actions button:hover {
-  background:#e5c04a;
-  transform:translateY(-2px);
-}
-
-.movie-actions button.secondary {
-  background:transparent;
-  border:1px solid rgba(255,255,255,0.1);
-  color:#fff;
-}
-
-.movie-actions button.secondary:hover {
-  border-color:var(--gold);
-  color:var(--gold);
-}
-
-/* ========================================
-   SALAS SECTION
-   ======================================== */
+/* SALAS */
 .salas-grid {
   display:grid;
   grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
@@ -345,12 +239,6 @@ nav a:hover {
   animation:fadeInUp 0.6s ease-out backwards;
 }
 
-.sala-card:hover {
-  transform:translateY(-8px);
-  box-shadow:0 12px 40px rgba(212,175,55,0.15);
-  border-color:rgba(212,175,55,0.2);
-}
-
 .sala-header {
   padding:20px;
   display:flex;
@@ -359,18 +247,6 @@ nav a:hover {
   border-bottom:1px solid rgba(255,255,255,0.05);
   position:relative;
   overflow:hidden;
-}
-
-.sala-header::before {
-  content:'';
-  position:absolute;
-  top:0;
-  right:0;
-  width:100px;
-  height:100px;
-  background:radial-gradient(circle,rgba(255,255,255,0.05),transparent);
-  border-radius:50%;
-  transform:translate(30%,-30%);
 }
 
 .sala-icono {
@@ -393,41 +269,6 @@ nav a:hover {
   letter-spacing:0.5px;
 }
 
-.sala-tipo {
-  display:inline-block;
-  font-size:11px;
-  font-weight:600;
-  color:var(--muted);
-  text-transform:uppercase;
-  letter-spacing:1px;
-  margin-top:4px;
-}
-
-.sala-body {
-  padding:20px;
-}
-
-.sala-info {
-  display:flex;
-  flex-direction:column;
-  gap:8px;
-  margin-bottom:16px;
-}
-
-.info-item {
-  display:flex;
-  align-items:center;
-  gap:8px;
-  font-size:13px;
-  color:var(--muted);
-}
-
-.info-item strong {
-  color:#fff;
-  font-weight:600;
-  min-width:90px;
-}
-
 .sala-desc {
   color:var(--muted);
   font-size:13px;
@@ -439,92 +280,7 @@ nav a:hover {
   border-left:3px solid var(--gold);
 }
 
-.disponibilidad-bar {
-  margin:16px 0;
-}
-
-.disp-label {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  margin-bottom:8px;
-  font-size:12px;
-  font-weight:600;
-}
-
-.progress-bar {
-  width:100%;
-  height:8px;
-  background:rgba(255,255,255,0.05);
-  border-radius:10px;
-  overflow:hidden;
-  position:relative;
-}
-
-.progress-fill {
-  height:100%;
-  transition:width 0.6s cubic-bezier(0.4,0,0.2,1);
-  border-radius:10px;
-  position:relative;
-  overflow:hidden;
-}
-
-.progress-fill::after {
-  content:'';
-  position:absolute;
-  top:0;
-  left:0;
-  right:0;
-  bottom:0;
-  background:linear-gradient(90deg,transparent,rgba(255,255,255,0.2),transparent);
-  animation:shimmer 2s infinite;
-}
-
-@keyframes shimmer {
-  0% {
-    transform:translateX(-100%);
-  }
-  100% {
-    transform:translateX(100%);
-  }
-}
-
-.sala-peliculas {
-  margin:16px 0;
-  padding:12px;
-  background:rgba(255,255,255,0.02);
-  border-radius:8px;
-}
-
-.sala-peliculas strong {
-  display:block;
-  margin-bottom:10px;
-  font-size:13px;
-  color:var(--gold);
-}
-
-.pelicula-tag {
-  display:inline-block;
-  background:rgba(212,175,55,0.1);
-  color:var(--gold);
-  padding:4px 10px;
-  border-radius:6px;
-  font-size:11px;
-  font-weight:600;
-  margin:4px 4px 4px 0;
-  border:1px solid rgba(212,175,55,0.2);
-  transition:all .3s;
-  cursor:pointer;
-}
-
-.pelicula-tag:hover {
-  background:rgba(212,175,55,0.2);
-  transform:translateY(-2px);
-}
-
-/* ========================================
-   RESERVAS
-   ======================================== */
+/* RESERVAS */
 .reservas-layout {
   display:grid;
   grid-template-columns:1fr 320px;
@@ -540,7 +296,7 @@ nav a:hover {
   color:var(--gold);
 }
 
-.reservas-layout select, 
+.reservas-layout select,
 .reservas-layout input {
   width:100%;
   padding:10px;
@@ -552,15 +308,13 @@ nav a:hover {
   margin-bottom:12px;
 }
 
-.reservas-layout select:focus, 
+.reservas-layout select:focus,
 .reservas-layout input:focus {
   outline:none;
   border-color:var(--gold);
 }
 
-/* ========================================
-   SEAT MAP
-   ======================================== */
+/* SEAT MAP */
 .seat-map {
   display:grid;
   grid-auto-rows:36px;
@@ -605,9 +359,7 @@ nav a:hover {
   transform:scale(1.1);
 }
 
-/* ========================================
-   MODAL
-   ======================================== */
+/* MODAL */
 .modal-backdrop {
   position:fixed;
   inset:0;
@@ -667,9 +419,7 @@ nav a:hover {
   background-position:center;
 }
 
-/* ========================================
-   ANIMATIONS
-   ======================================== */
+/* ANIMATIONS */
 @keyframes fadeInUp {
   from {
     opacity:0;
@@ -681,66 +431,94 @@ nav a:hover {
   }
 }
 
-.movie-card:nth-child(1),
-.sala-card:nth-child(1) {
-  animation-delay:0.1s;
+/* ILUSTRES (PREMIUM) */
+.ilustres-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 22px;
+  margin-top: 20px;
 }
 
-.movie-card:nth-child(2),
-.sala-card:nth-child(2) {
-  animation-delay:0.2s;
+.ilustre-card {
+  background: var(--card);
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.05);
+  box-shadow: 0 8px 28px rgba(0,0,0,0.45);
+  transition: transform .3s, box-shadow .3s;
+  position: relative;
 }
 
-.movie-card:nth-child(3),
-.sala-card:nth-child(3) {
-  animation-delay:0.3s;
+.ilustre-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(212,175,55,0.2);
 }
 
-.movie-card:nth-child(4),
-.sala-card:nth-child(4) {
-  animation-delay:0.4s;
+.ilustre-photo {
+  height: 260px;
+  background-size: cover;
+  background-position: center;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
 }
 
-.movie-card:nth-child(5),
-.sala-card:nth-child(5) {
-  animation-delay:0.5s;
+.ilustre-content {
+  padding: 16px 18px;
 }
 
-/* ========================================
-   FOOTER
-   ======================================== */
-footer {
-  margin-top:60px;
-  padding:20px 0;
-  text-align:center;
-  color:var(--muted);
-  border-top:1px solid rgba(255,255,255,0.05);
+.ilustre-content h4 {
+  font-size: 18px;
+  color: var(--gold);
+  margin-bottom: 8px;
+  font-weight: 700;
 }
 
-/* ========================================
-   RESPONSIVE
-   ======================================== */
+.ilustre-content p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.ilustre-more {
+  margin-top: 14px;
+  padding: 8px 12px;
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all .3s;
+  width: 100%;
+}
+
+.ilustre-more:hover {
+  background: var(--gold);
+  color: #000;
+}
+
+/* RESPONSIVE */
 @media(max-width:980px) {
   .hero {
     grid-template-columns:1fr;
   }
-  
+
   .reservas-layout {
     grid-template-columns:1fr;
   }
-  
+
   .movie-grid {
     grid-template-columns:1fr;
   }
-  
+
   .salas-grid {
     grid-template-columns:1fr;
   }
-  
+
   nav {
     gap:12px;
   }
-  
+
   nav a {
     font-size:13px;
   }
@@ -750,25 +528,29 @@ footer {
   .container {
     width:95%;
   }
-  
+
   header {
     flex-direction:column;
     align-items:flex-start;
   }
-  
+
   .hero-left h2 {
     font-size:28px;
   }
-  
+
   .section h3 {
     font-size:24px;
   }
-  
+
   .cards {
     grid-template-columns:1fr;
   }
-  
+
   .movie-card .poster {
     height:280px;
+  }
+
+  .movie-grid {
+    grid-template-columns:1fr;
   }
 }
