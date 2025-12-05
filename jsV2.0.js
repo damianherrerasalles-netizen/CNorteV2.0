@@ -10,13 +10,13 @@ const salas = [
 ];
 
 const movies = [
-  { id:1, title:"La tierra de los artistas", poster:"assets/La_Tierra_Artistas.jpg", duration:"1h 42m", rating:"10+", type:"estreno", synopsis:"Un recorrido emotivo por la vida de pintores y escritores de Yarumal, explorando su legado cultural.", salaId:1, times:{"2025-11-28":["15:00","18:30","20:45"],"2025-11-29":["14:00","17:00","19:30"]}},
-  { id:2, title:"Viento sobre el yarumo", poster:"assets/Viento_Yarumo.png", duration:"1h 30m", rating:"13+", type:"cartelera", synopsis:"Drama local con paisajes impresionantes del norte antioqueño y una historia conmovedora.", salaId:2, times:{"2025-11-27":["14:00","17:00","19:30"],"2025-11-28":["16:00","18:30"]}},
-  { id:3, title:"Cuentos de la plaza", poster:"assets/Cuentos_Plaza.png", duration:"0h 55m", rating:"Todos", type:"cartelera", synopsis:"Corto documental sobre la plaza principal de Yarumal y las historias de su gente.", salaId:4, times:{"2025-11-26":["16:00","19:00"],"2025-11-27":["15:00","18:00"]}},
-  { id:4, title:"Aventuras en 3D: El Dragón del Norte", poster:"assets/Dragon_Del_Norte.png", duration:"2h 05m", rating:"7+", type:"cartelera", synopsis:"Película animada en 3D sobre un dragón mágico que protege las montañas antioqueñas.", salaId:3, times:{"2025-11-28":["13:00","16:00","19:00"],"2025-11-29":["12:00","15:00","18:00"]}},
-  { id:5, title:"El pequeño explorador", poster:"assets/El_pequeno_explorador.png", duration:"1h 15m", rating:"Todos", type:"cartelera", synopsis:"Aventura infantil sobre un niño que descubre los secretos mágicos del bosque.", salaId:5, times:{"2025-11-27":["10:00","14:00","16:30"],"2025-11-28":["11:00","13:30","16:00"]}},
-  { id:6, title:"Héroes del café", poster:"assets/Heroes_del_cafe.png", duration:"1h 50m", rating:"13+", type:"cartelera", synopsis:"Documental inspirador sobre los caficultores del norte antioqueño y su lucha diaria.", salaId:2, times:{"2025-11-29":["15:00","18:00","20:30"]}},
-  { id:7, title:"Ritmos de mi tierra", poster:"assets/Ritmos_Tierra.png", duration:"1h 38m", rating:"Todos", type:"cartelera", synopsis:"Musical que celebra la música tradicional del norte de Antioquia con ritmos auténticos.", salaId:1, times:{"2025-11-27":["17:00","20:00"],"2025-11-28":["16:30","19:30"]}}
+  { id:1, title:"La tierra de los artistas", poster:"La_Tierra_Artistas.jpg", duration:"1h 42m", rating:"10+", type:"estreno", synopsis:"Un recorrido emotivo por la vida de pintores y escritores de Yarumal, explorando su legado cultural.", salaId:1, times:{"2025-11-28":["15:00","18:30","20:45"],"2025-11-29":["14:00","17:00","19:30"]}},
+  { id:2, title:"Viento sobre el yarumo", poster:"Viento_Yarumo.png", duration:"1h 30m", rating:"13+", type:"cartelera", synopsis:"Drama local con paisajes impresionantes del norte antioqueño y una historia conmovedora.", salaId:2, times:{"2025-11-27":["14:00","17:00","19:30"],"2025-11-28":["16:00","18:30"]}},
+  { id:3, title:"Cuentos de la plaza", poster:"Cuentos_Plaza.png", duration:"0h 55m", rating:"Todos", type:"cartelera", synopsis:"Corto documental sobre la plaza principal de Yarumal y las historias de su gente.", salaId:4, times:{"2025-11-26":["16:00","19:00"],"2025-11-27":["15:00","18:00"]}},
+  { id:4, title:"Aventuras en 3D: El Dragón del Norte", poster:"Dragon_Del_Norte.png", duration:"2h 05m", rating:"7+", type:"cartelera", synopsis:"Película animada en 3D sobre un dragón mágico que protege las montañas antioqueñas.", salaId:3, times:{"2025-11-28":["13:00","16:00","19:00"],"2025-11-29":["12:00","15:00","18:00"]}},
+  { id:5, title:"El pequeño explorador", poster:"El_pequeno_explorador.png", duration:"1h 15m", rating:"Todos", type:"cartelera", synopsis:"Aventura infantil sobre un niño que descubre los secretos mágicos del bosque.", salaId:5, times:{"2025-11-27":["10:00","14:00","16:30"],"2025-11-28":["11:00","13:30","16:00"]}},
+  { id:6, title:"Héroes del café", poster:"Heroes_del_cafe.png", duration:"1h 50m", rating:"13+", type:"cartelera", synopsis:"Documental inspirador sobre los caficultores del norte antioqueño y su lucha diaria.", salaId:2, times:{"2025-11-29":["15:00","18:00","20:30"]}},
+  { id:7, title:"Ritmos de mi tierra", poster:"Ritmos_Tierra.png", duration:"1h 38m", rating:"Todos", type:"cartelera", synopsis:"Musical que celebra la música tradicional del norte de Antioquia con ritmos auténticos.", salaId:1, times:{"2025-11-27":["17:00","20:00"],"2025-11-28":["16:30","19:30"]}}
 ];
 
 // ========================================
@@ -307,8 +307,8 @@ function verPelicula(movieId) {
 // ILUSTRES DATA + RENDER + MODAL UNIFORME
 // ========================================
 const ilustres = [
-  { nombre:"Francisco Antonio Cano", descripcion:"Artista plástico de renombre, considerado uno de los referentes del arte antioqueño.", foto:"assets/ilustres/francisco_cano.png" },
-  { nombre:"Epifanio Mejía", descripcion:"Poeta y escritor, autor del himno de Antioquia y figura emblemática de la literatura regional.", foto:"assets/ilustres/epifanio_mejia.png" },
+  { nombre:"Francisco Antonio Cano", descripcion:"Artista plástico de renombre, considerado uno de los referentes del arte antioqueño.", foto:"francisco_cano.png" },
+  { nombre:"Epifanio Mejía", descripcion:"Poeta y escritor, autor del himno de Antioquia y figura emblemática de la literatura regional.", foto:"Epifanio_Mejia.png" },
   { nombre:"Padre Marianito", descripcion:"Presbítero beatificado en el año 2000 por su vida espiritual y servicio comunitario.", foto:"assets/ilustres/marianito.png" },
   { nombre:"Benjamín de la Calle", descripcion:"Fotógrafo reconocido nacional e internacionalmente por el valor documental de su obra.", foto:"assets/ilustres/benjamin_calle.png" },
   { nombre:"Rubén Piedrahíta Arango", descripcion:"Vicealmirante de la República y Ministro de Obras Públicas.", foto:"assets/ilustres/ruben_piedrahita.png" },
